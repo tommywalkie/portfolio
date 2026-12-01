@@ -5,7 +5,7 @@
     "title": "Privacy Policy",
     "subtitle": "The short version: I keep things minimal, I don't sell a thing about you, and there are no creepy trackers hiding in the corner. Fancy the longer version? It's right below.",
     "lastUpdated": "Last updated",
-    "lastUpdatedDate": "November 2026",
+    "lastUpdatedDate": "December 2026",
     "sections": {
       "overview": {
         "title": "Overview",
@@ -42,6 +42,29 @@
           ]
         }
       },
+      "botProtection": {
+        "title": "Bot protection",
+        "content": {
+          "before": "To keep spam bots away, this site is protected by ",
+          "link": "Anubis",
+          "after": ", running on my own server. On your first visit, your browser automatically solves a small challenge, then gets a pass that lets you through."
+        },
+        "whatWeCollect": {
+          "title": "What it stores:",
+          "items": [
+            "A pass cookie, valid for 7 days",
+            "A short-lived verification cookie (about 30 minutes), used only during the challenge",
+            "Your IP address, browser type, and language, in server logs used only to block abuse and deleted automatically on a rolling basis"
+          ]
+        },
+        "whatWeDontCollect": {
+          "title": "What it doesn't:",
+          "items": [
+            "No tracking, no fingerprinting, no analytics",
+            "No third-party services — it never leaves my server"
+          ]
+        }
+      },
       "contactForm": {
         "title": "Contact",
         "content": {
@@ -65,7 +88,7 @@
         "whatWeDontCollect": {
           "title": "What it doesn't:",
           "items": [
-            "No cookies or tracking identifiers",
+            "No tracking identifiers (the only cookie involved is the bot-protection pass described above)",
             "No third-party services, advertisers, or data brokers",
             "No newsletter and no marketing — it's read to reply to you, nothing else",
             "Nothing is sold or shared, and you can ask me to delete it at any time"
@@ -80,7 +103,7 @@
     "title": "Politique de confidentialité",
     "subtitle": "La version courte : je garde tout au minimum, je ne revends rien sur vous, et aucun traqueur louche ne se cache dans un coin. La version longue est juste en dessous.",
     "lastUpdated": "Dernière mise à jour",
-    "lastUpdatedDate": "Novembre 2026",
+    "lastUpdatedDate": "Décembre 2026",
     "sections": {
       "overview": {
         "title": "Aperçu",
@@ -117,6 +140,29 @@
           ]
         }
       },
+      "botProtection": {
+        "title": "Protection anti-robots",
+        "content": {
+          "before": "Pour tenir les robots spammeurs à distance, ce site est protégé par ",
+          "link": "Anubis",
+          "after": ", hébergé sur mon propre serveur. Lors de votre première visite, votre navigateur résout automatiquement un petit défi, puis reçoit un laissez-passer."
+        },
+        "whatWeCollect": {
+          "title": "Ce qu'il stocke :",
+          "items": [
+            "Un cookie de passage, valable 7 jours",
+            "Un cookie de vérification de courte durée (environ 30 minutes), utilisé uniquement pendant le défi",
+            "Votre adresse IP, le type et la langue de votre navigateur, dans des journaux serveur utilisés uniquement pour bloquer les abus et supprimés automatiquement au fil de l'eau"
+          ]
+        },
+        "whatWeDontCollect": {
+          "title": "Ce qu'il ne fait pas :",
+          "items": [
+            "Aucun suivi, aucune empreinte numérique, aucune analytique",
+            "Aucun service tiers — rien ne quitte mon serveur"
+          ]
+        }
+      },
       "contactForm": {
         "title": "Contact",
         "content": {
@@ -140,7 +186,7 @@
         "whatWeDontCollect": {
           "title": "Ce qu'il ne fait pas :",
           "items": [
-            "Aucun cookie ni identifiant de suivi",
+            "Aucun identifiant de suivi (le seul cookie impliqué est le cookie anti-robots décrit ci-dessus)",
             "Aucun service tiers, annonceur ou courtier en données",
             "Pas de newsletter, pas de marketing — il sert à vous répondre, rien d'autre",
             "Rien n'est vendu ni partagé, et vous pouvez me demander de le supprimer à tout moment"

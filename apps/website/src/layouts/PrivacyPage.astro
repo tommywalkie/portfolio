@@ -6,6 +6,7 @@ import {
   ArrowLeftIcon,
   ShieldCheckIcon,
   ChartColumnIcon,
+  BotIcon,
   CheckIcon,
   XIcon,
   SendIcon,
@@ -82,6 +83,38 @@ const externalLink = `${link} inline-flex items-center gap-1`;
         <h3 class="text-base font-semibold mb-3 text-primary-800 dark:text-primary-200">{t.sections.analytics.whatWeDontCollect.title}</h3>
         <ul class="space-y-2">
           {t.sections.analytics.whatWeDontCollect.items.map((item) => (
+            <li class="flex items-start gap-3">
+              <XIcon class="w-4 h-4 mt-1 shrink-0 text-primary-400 dark:text-primary-500" />
+              <span class="text-primary-700 dark:text-primary-300">{item}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section class={`${card} mb-6`}>
+        <div class="flex items-center gap-3 mb-4">
+          <span class={iconBadge}>
+            <BotIcon class="w-5 h-5" />
+          </span>
+          <h2 class="text-xl font-semibold">{t.sections.botProtection.title}</h2>
+        </div>
+        <p class="text-primary-700 dark:text-primary-300 mb-6">
+          {t.sections.botProtection.content.before}<a href="https://anubis.techaro.lol/" target="_blank" rel="noopener noreferrer" class={externalLink}>{t.sections.botProtection.content.link}<ExternalLinkIcon class="w-3.5 h-3.5 shrink-0" aria-hidden="true" /></a>{t.sections.botProtection.content.after}
+        </p>
+
+        <h3 class="text-base font-semibold mb-3 text-primary-800 dark:text-primary-200">{t.sections.botProtection.whatWeCollect.title}</h3>
+        <ul class="space-y-2 mb-6">
+          {t.sections.botProtection.whatWeCollect.items.map((item) => (
+            <li class="flex items-start gap-3">
+              <CheckIcon class="w-4 h-4 mt-1 shrink-0 text-secondary-600 dark:text-secondary-500" />
+              <span class="text-primary-700 dark:text-primary-300">{item}</span>
+            </li>
+          ))}
+        </ul>
+
+        <h3 class="text-base font-semibold mb-3 text-primary-800 dark:text-primary-200">{t.sections.botProtection.whatWeDontCollect.title}</h3>
+        <ul class="space-y-2">
+          {t.sections.botProtection.whatWeDontCollect.items.map((item) => (
             <li class="flex items-start gap-3">
               <XIcon class="w-4 h-4 mt-1 shrink-0 text-primary-400 dark:text-primary-500" />
               <span class="text-primary-700 dark:text-primary-300">{item}</span>
