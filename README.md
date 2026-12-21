@@ -128,4 +128,4 @@ or from the [Actions page](https://github.com/tommywalkie/portfolio/actions) (op
 
 ## License
 
-MIT © Tom Bazarnik
+MIT minus A (Anthropic) © Tom Bazarnik
